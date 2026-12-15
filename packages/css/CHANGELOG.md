@@ -1,5 +1,15 @@
 # @vanilla-extract/css
 
+## 1.21.4
+
+### Patch Changes
+
+- [#1835](https://github.com/vanilla-extract-css/vanilla-extract/pull/1835) [`1e176bf`](https://github.com/vanilla-extract-css/vanilla-extract/commit/1e176bf9d1639a12b382f15b251997a105bf4918) Thanks [@askoufis](https://github.com/askoufis)! - Fix nesting selectors (`&`) in `selectors` and `@scope` merging with adjacent text into a different local class name
+  
+  For example, given local class names `a`, `b` and `ab`, the selector `a&` within the style for `b` previously produced `.ab` instead of `.a.b`. This is a rare edge case that can only happen with custom identifiers that aren't distinctive, such as very short ones.
+
+- [#1809](https://github.com/vanilla-extract-css/vanilla-extract/pull/1809) [`120d2f4`](https://github.com/vanilla-extract-css/vanilla-extract/commit/120d2f4256d74a6fee880ed2d27140e861a1dc1b) Thanks [@bardrop](https://github.com/bardrop)! - Add missing unitless properties `aspectRatio`, `fontSizeAdjust`, `hyphenateLimitChars` and `mathDepth`
+
 ## 1.21.3
 
 ### Patch Changes
